@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 330" width="1200" height="330" role="img" aria-labelledby="t d">
+<title id="t">Years of experience</title>
+<desc id="d">Software engineering 8+ years, front-end development 7+ years, DevOps 5+ years</desc>
+<style>
+.g{transform-box:fill-box;transform-origin:left;animation:g 1.6s cubic-bezier(.2,.7,.2,1)}.g2{animation-duration:2s}.g3{animation-duration:2.4s}
+@keyframes g{0%{transform:scaleX(0)}}
+.s{animation:s 5s linear infinite}.s2{animation-delay:-1.5s}.s3{animation-delay:-3s}
+@keyframes s{0%{transform:translateX(0)}100%{transform:translateX(900px)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}.s,.s2,.s3{opacity:0}}
+</style>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0d1526"/><stop offset="1" stop-color="#15213a"/></linearGradient>
+<linearGradient id="sh"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".45"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<linearGradient id="a"><stop offset="0" stop-color="#e2b866" stop-opacity=".25"/><stop offset=".35" stop-color="#e2b866"/></linearGradient><clipPath id="ka"><rect x="330" y="62" width="710" height="30" rx="6"/></clipPath>
+<linearGradient id="b"><stop offset="0" stop-color="#5cc8c0" stop-opacity=".25"/><stop offset=".35" stop-color="#5cc8c0"/></linearGradient><clipPath id="kb"><rect x="418.75" y="130" width="621.25" height="30" rx="6"/></clipPath>
+<linearGradient id="c"><stop offset="0" stop-color="#8fa8ff" stop-opacity=".25"/><stop offset=".35" stop-color="#8fa8ff"/></linearGradient><clipPath id="kc"><rect x="596.25" y="198" width="443.75" height="30" rx="6"/></clipPath>
+</defs>
+<rect width="1200" height="330" rx="16" fill="url(#bg)"/>
+<path d="M1040 44V256M951.25 44V256M862.5 44V256M773.75 44V256M685 44V256M596.25 44V256M507.5 44V256M418.75 44V256M330 44V256" stroke="#8fa8ff" stroke-opacity=".16"/>
+<g font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+<text x="62" y="84" font-size="21" fill="#f7f1e3">Software engineering</text>
+<rect class="g g1" x="330" y="62" width="710" height="30" rx="6" fill="url(#a)"/>
+<g clip-path="url(#ka)"><rect class="s s1" x="200" y="62" width="120" height="30" fill="url(#sh)"/></g>
+<text x="1062" y="90" font-family="Georgia, 'Times New Roman', serif" font-size="38" fill="#e2b866">8+</text>
+<text x="62" y="152" font-size="21" fill="#f7f1e3">Front-end development</text>
+<rect class="g g2" x="418.75" y="130" width="621.25" height="30" rx="6" fill="url(#b)"/>
+<g clip-path="url(#kb)"><rect class="s s2" x="200" y="130" width="120" height="30" fill="url(#sh)"/></g>
+<text x="1062" y="158" font-family="Georgia, 'Times New Roman', serif" font-size="38" fill="#5cc8c0">7+</text>
+<text x="62" y="220" font-size="21" fill="#f7f1e3">DevOps</text>
+<rect class="g g3" x="596.25" y="198" width="443.75" height="30" rx="6" fill="url(#c)"/>
+<g clip-path="url(#kc)"><rect class="s s3" x="200" y="198" width="120" height="30" fill="url(#sh)"/></g>
+<text x="1062" y="226" font-family="Georgia, 'Times New Roman', serif" font-size="38" fill="#8fa8ff">5+</text>
+<g font-size="18" fill="#a9b4c6" text-anchor="middle"><text x="330" y="286">8 years ago</text><text x="685" y="286">4 years ago</text><text x="1040" y="286">Today</text></g>
+</g>
+</svg>
