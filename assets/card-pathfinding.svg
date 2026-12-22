@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 590 180" width="590" height="180" role="img" aria-labelledby="t">
+<title id="t">pathfinding-jpsw-algorithm: Pathfinding on weighted grids. Copy of Daniel Harabor’s library</title>
+<style>.w{stroke-dasharray:240;animation:w 5s ease-in-out infinite}
+@keyframes w{0%{stroke-dashoffset:240}55%,85%{stroke-dashoffset:0;opacity:1}100%{stroke-dashoffset:0;opacity:0}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}.p{opacity:0}}</style>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0d1526"/><stop offset="1" stop-color="#15213a"/></linearGradient></defs>
+<rect x="1.5" y="1.5" width="587" height="177" rx="14" fill="url(#bg)" stroke="#5cc8c0" stroke-opacity=".5" stroke-width="2"/>
+<rect x="34" y="31" width="21" height="21" rx="3" fill="#1d2b47"/><rect x="58" y="31" width="21" height="21" rx="3" fill="#1d2b47"/><rect x="82" y="31" width="21" height="21" rx="3" fill="#1d2b47"/><rect x="106" y="31" width="21" height="21" rx="3" fill="#4a5f8a"/><rect x="130" y="31" width="21" height="21" rx="3" fill="#1d2b47"/><rect x="34" y="55" width="21" height="21" rx="3" fill="#1d2b47"/><rect x="58" y="55" width="21" height="21" rx="3" fill="#4a5f8a"/><rect x="82" y="55" width="21" height="21" rx="3" fill="#1d2b47"/><rect x="106" y="55" width="21" height="21" rx="3" fill="#1d2b47"/><rect x="130" y="55" width="21" height="21" rx="3" fill="#1d2b47"/><rect x="34" y="79" width="21" height="21" rx="3" fill="#1d2b47"/><rect x="58" y="79" width="21" height="21" rx="3" fill="#4a5f8a"/><rect x="82" y="79" width="21" height="21" rx="3" fill="#4a5f8a"/><rect x="106" y="79" width="21" height="21" rx="3" fill="#1d2b47"/><rect x="130" y="79" width="21" height="21" rx="3" fill="#1d2b47"/><rect x="34" y="103" width="21" height="21" rx="3" fill="#4a5f8a"/><rect x="58" y="103" width="21" height="21" rx="3" fill="#1d2b47"/><rect x="82" y="103" width="21" height="21" rx="3" fill="#1d2b47"/><rect x="106" y="103" width="21" height="21" rx="3" fill="#4a5f8a"/><rect x="130" y="103" width="21" height="21" rx="3" fill="#1d2b47"/><rect x="34" y="127" width="21" height="21" rx="3" fill="#1d2b47"/><rect x="58" y="127" width="21" height="21" rx="3" fill="#1d2b47"/><rect x="82" y="127" width="21" height="21" rx="3" fill="#1d2b47"/><rect x="106" y="127" width="21" height="21" rx="3" fill="#1d2b47"/><rect x="130" y="127" width="21" height="21" rx="3" fill="#1d2b47"/>
+<path class="w" d="M44 41H92L116 65V89L140 113V137" fill="none" stroke="#5cc8c0" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="44" cy="41" r="7" fill="#e2b866"/><circle cx="140" cy="137" r="7" fill="#e2b866"/>
+<g font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+<text x="180" y="68" font-size="25" font-weight="600" fill="#f7f1e3">pathfinding-jpsw-algorithm</text>
+<text x="180" y="104" font-size="21" fill="#a9b4c6">Pathfinding on weighted grids</text>
+<text x="180" y="138" font-size="19" fill="#5cc8c0">Copy of Daniel Harabor’s library</text>
+</g>
+</svg>
