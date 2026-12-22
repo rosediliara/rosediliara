@@ -39,13 +39,13 @@ I build web applications and look after what they run on: the interface people u
 
 ### Projects
 
-My work so far has been in private repositories. I am now starting to publish, and new projects will appear here one by one.
+<img src="./assets/projects.svg" width="100%" alt="Now going public. My work so far has been in private repositories; new projects will appear here one by one.">
 
-<details>
-<summary>Other people's projects I keep a copy of</summary>
-<br>
+### Forks and copies
 
-- [pathfinding-jpsw-algorithm](https://github.com/rosediliara/pathfinding-jpsw-algorithm): weighted-grid pathfinding, from [Daniel Harabor's library](https://bitbucket.org/dharabor/pathfinding/)
-- [VoiceStudio](https://github.com/rosediliara/VoiceStudio): local voice cloning and dubbing, forked from [debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio)
+<p align="center">
+<a href="https://github.com/rosediliara/pathfinding-jpsw-algorithm"><img src="./assets/card-pathfinding.svg" width="49%" alt="pathfinding-jpsw-algorithm: pathfinding on weighted grids, a copy of Daniel Harabor's library"></a>
+<a href="https://github.com/rosediliara/VoiceStudio"><img src="./assets/card-voicestudio.svg" width="49%" alt="VoiceStudio: local voice cloning and dubbing, a fork of debpalash/VoiceStudio"></a>
+</p>
 
-</details>
+<p align="center"><sub>Original projects: <a href="https://bitbucket.org/dharabor/pathfinding/">Daniel Harabor's pathfinding library</a> · <a href="https://github.com/debpalash/VoiceStudio">debpalash/VoiceStudio</a></sub></p>
