@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 380" width="1200" height="380" role="img" aria-labelledby="t d">
+<title id="t">Software Engineer</title>
+<desc id="d">Software engineering 8+ years, front-end development 7+ years, DevOps 5+ years</desc>
+<rect width="1200" height="380" rx="14" fill="#101826"/>
+<rect x="0.5" y="0.5" width="1199" height="379" rx="13.5" fill="none" stroke="#2b3850"/>
+<g font-family="Georgia, 'Times New Roman', serif">
+<text x="72" y="142" font-size="76" fill="#f4efe4">Software Engineer</text>
+<text x="72" y="306" font-size="46" fill="#d9b36c">8+</text>
+<text x="432" y="306" font-size="46" fill="#d9b36c">7+</text>
+<text x="792" y="306" font-size="46" fill="#d9b36c">5+</text>
+</g>
+<g font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+<text x="74" y="190" font-size="25" fill="#a9b4c6">Web applications, from the interface to the infrastructure</text>
+<g font-size="21" fill="#f4efe4">
+<text x="142" y="292">Software engineering</text>
+<text x="502" y="292">Front-end development</text>
+<text x="862" y="292">DevOps</text>
+</g>
+<g font-size="19" fill="#a9b4c6">
+<text x="142" y="318">years</text>
+<text x="502" y="318">years</text>
+<text x="862" y="318">years</text>
+</g>
+</g>
+<path d="M72 236H1128" stroke="#2b3850" stroke-width="1.5"/>
+</svg>
