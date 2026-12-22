@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 350" width="1200" height="350" role="img" aria-labelledby="t d">
+<title id="t">Now going public</title>
+<desc id="d">A private line of commits branches into a public one that leads to three project slots</desc>
+<style>
+.p{offset-path:path('M62 222H330C400 222 400 292 470 292H1140');offset-rotate:0deg;animation:m 6s linear infinite}
+.q{animation-delay:-3s}
+@keyframes m{0%{offset-distance:0%;opacity:0}4%,95%{opacity:1}100%{offset-distance:100%;opacity:0}}
+.c{animation:c 3s ease-out infinite}.c1{animation-delay:.55s}.c2{animation-delay:1.4s}.c3{animation-delay:2.25s}
+@keyframes c{0%{opacity:.25}10%{opacity:1}100%{opacity:.25}}
+.l{animation:l 3s ease-in-out infinite}
+@keyframes l{50%{opacity:.4}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}.p{opacity:0}}
+</style>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0d1526"/><stop offset="1" stop-color="#15213a"/></linearGradient>
+<linearGradient id="r" gradientUnits="userSpaceOnUse" x1="62" y1="0" x2="1140" y2="0"><stop offset="0" stop-color="#4a5f8a"/><stop offset=".3" stop-color="#8fa8ff"/><stop offset=".5" stop-color="#5cc8c0"/><stop offset="1" stop-color="#e2b866"/></linearGradient>
+<radialGradient id="h"><stop offset="0" stop-color="#fff3cf"/><stop offset=".3" stop-color="#e2b866" stop-opacity=".7"/><stop offset="1" stop-color="#e2b866" stop-opacity="0"/></radialGradient>
+<pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.1" fill="#8fa8ff" fill-opacity=".16"/></pattern>
+</defs>
+<rect width="1200" height="350" rx="16" fill="url(#bg)"/>
+<rect x="640" width="560" height="350" rx="16" fill="url(#dots)"/>
+<text x="60" y="92" font-family="Georgia, 'Times New Roman', serif" font-size="46" fill="#f7f1e3">Now going public</text>
+<text x="62" y="136" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" fill="#a9b4c6">New projects will appear here one by one.</text>
+<path d="M330 222H590" stroke="#4a5f8a" stroke-width="3" stroke-dasharray="4 8"/>
+<path d="M62 222H330C400 222 400 292 470 292H1140" fill="none" stroke="url(#r)" stroke-width="4"/>
+<circle cx="62" cy="222" r="8" fill="#0d1526" stroke="#8fa8ff" stroke-width="3"/><circle cx="129" cy="222" r="8" fill="#0d1526" stroke="#8fa8ff" stroke-width="3"/><circle cx="196" cy="222" r="8" fill="#0d1526" stroke="#8fa8ff" stroke-width="3"/><circle cx="263" cy="222" r="8" fill="#0d1526" stroke="#8fa8ff" stroke-width="3"/><circle cx="330" cy="222" r="8" fill="#0d1526" stroke="#8fa8ff" stroke-width="3"/>
+<g font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19">
+<path d="M65 262V257a6 6 0 0 1 12 0V262" fill="none" stroke="#a9bbff" stroke-width="2.5"/><rect x="61" y="262" width="20" height="15" rx="3" fill="#a9bbff"/>
+<text x="92" y="277" fill="#a9bbff">Private repositories</text>
+<text x="484" y="322" fill="#5cc8c0">Public</text>
+</g>
+<path d="M760 292V250" stroke="#e2b866" stroke-width="2.5" stroke-dasharray="3 5"/>
+<rect x="690" y="54" width="140" height="196" rx="12" fill="#17233a" stroke="#e2b866" stroke-opacity=".45" stroke-width="2" stroke-dasharray="7 7"/>
+<g class="c c1"><rect x="690" y="54" width="140" height="196" rx="12" fill="#e2b866" fill-opacity=".14" stroke="#e2b866" stroke-width="2.5"/><circle cx="760" cy="292" r="15" fill="#e2b866" fill-opacity=".35"/></g>
+<text x="708" y="106" font-family="Georgia, 'Times New Roman', serif" font-size="38" fill="#e2b866">01</text>
+<g class="l" fill="#3a4d75" style="animation-delay:0s"><rect x="708" y="134" width="104" height="12" rx="6"/><rect x="708" y="158" width="78" height="12" rx="6"/><rect x="708" y="206" width="44" height="20" rx="10"/></g>
+<circle cx="760" cy="292" r="8" fill="#0d1526" stroke="#e2b866" stroke-width="3"/>
+<path d="M920 292V250" stroke="#5cc8c0" stroke-width="2.5" stroke-dasharray="3 5"/>
+<rect x="850" y="54" width="140" height="196" rx="12" fill="#17233a" stroke="#5cc8c0" stroke-opacity=".45" stroke-width="2" stroke-dasharray="7 7"/>
+<g class="c c2"><rect x="850" y="54" width="140" height="196" rx="12" fill="#5cc8c0" fill-opacity=".14" stroke="#5cc8c0" stroke-width="2.5"/><circle cx="920" cy="292" r="15" fill="#5cc8c0" fill-opacity=".35"/></g>
+<text x="868" y="106" font-family="Georgia, 'Times New Roman', serif" font-size="38" fill="#5cc8c0">02</text>
+<g class="l" fill="#3a4d75" style="animation-delay:-0.6s"><rect x="868" y="134" width="104" height="12" rx="6"/><rect x="868" y="158" width="78" height="12" rx="6"/><rect x="868" y="206" width="44" height="20" rx="10"/></g>
+<circle cx="920" cy="292" r="8" fill="#0d1526" stroke="#5cc8c0" stroke-width="3"/>
+<path d="M1080 292V250" stroke="#8fa8ff" stroke-width="2.5" stroke-dasharray="3 5"/>
+<rect x="1010" y="54" width="140" height="196" rx="12" fill="#17233a" stroke="#8fa8ff" stroke-opacity=".45" stroke-width="2" stroke-dasharray="7 7"/>
+<g class="c c3"><rect x="1010" y="54" width="140" height="196" rx="12" fill="#8fa8ff" fill-opacity=".14" stroke="#8fa8ff" stroke-width="2.5"/><circle cx="1080" cy="292" r="15" fill="#8fa8ff" fill-opacity=".35"/></g>
+<text x="1028" y="106" font-family="Georgia, 'Times New Roman', serif" font-size="38" fill="#8fa8ff">03</text>
+<g class="l" fill="#3a4d75" style="animation-delay:-1.2s"><rect x="1028" y="134" width="104" height="12" rx="6"/><rect x="1028" y="158" width="78" height="12" rx="6"/><rect x="1028" y="206" width="44" height="20" rx="10"/></g>
+<circle cx="1080" cy="292" r="8" fill="#0d1526" stroke="#8fa8ff" stroke-width="3"/>
+<circle class="p" r="20" fill="url(#h)"/><circle class="p q" r="20" fill="url(#h)"/>
+</svg>
